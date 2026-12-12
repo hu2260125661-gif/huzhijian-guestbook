@@ -6,9 +6,9 @@ GitHub Pages 공개 사이트와 localhost 실행을 모두 지원합니다.
 
 ## 공개 주소
 
-- GitHub Pages: <https://yuexiahu9-png.github.io/huzhijian-guestbook/>
-- GitHub 저장소: <https://github.com/yuexiahu9-png/huzhijian-guestbook>
-- 배포 패키지(zip): <https://github.com/yuexiahu9-png/huzhijian-guestbook/releases/download/v1.0.0/huzhijian-guestbook.zip>
+- GitHub Pages: <https://hu2260125661-gif.github.io/huzhijian-guestbook/>
+- GitHub 저장소: <https://github.com/hu2260125661-gif/huzhijian-guestbook>
+- 배포 패키지(zip): <https://github.com/hu2260125661-gif/huzhijian-guestbook/releases/download/v1.0.0/huzhijian-guestbook.zip>
 - 로컬 주소: <http://localhost:8000/>
 
 ## 페이지
@@ -95,7 +95,7 @@ GET    /rest/v1/guestbook?select=id,name,message,created_at&book_id=eq.<BOOK_ID>
 1. GitHub에 `huzhijian-guestbook` 저장소를 만듭니다.
 2. `main` 브랜치를 push합니다.
 3. **Settings → Pages → Build and deployment → Deploy from a branch**에서 `main` / `/ (root)`를 선택합니다.
-4. 잠시 뒤 <https://yuexiahu9-png.github.io/huzhijian-guestbook/>에서 확인합니다.
+4. 잠시 뒤 <https://hu2260125661-gif.github.io/huzhijian-guestbook/>에서 확인합니다.
 
 GitHub Pages에는 `config.json`을 올리지 않습니다. 따라서 공개 사이트의 방명록 페이지는 화면과 안내 문구만 보여 주고, 실제 저장 기능은 localhost에서 동작합니다.
 
