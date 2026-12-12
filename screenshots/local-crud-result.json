@@ -1,0 +1,80 @@
+{
+  "base": "http://localhost:8000",
+  "checks": {
+    "greeting": {
+      "defaultText": "이곳은 HTML, CSS, JavaScript로 만든 작은 방명록입니다. 편하게 둘러보고 한 줄 남겨 주세요.",
+      "changedText": "안녕하세요! 오늘도 반갑습니다.",
+      "persistedAfterReload": true
+    },
+    "theme": {
+      "changedTo": "dark",
+      "persistedAfterReload": true
+    },
+    "counter": {
+      "afterTwoClicks": 2,
+      "persistedAfterReload": true
+    },
+    "mobileMenu": {
+      "collapsedHeaderHeight": 48,
+      "openHeaderHeight": 193.5,
+      "toggleVisible": true,
+      "navHiddenBefore": true,
+      "navVisibleAfter": true
+    },
+    "pages": {
+      "about": "http://localhost:8000/about.html",
+      "guestbook": "http://localhost:8000/guestbook.html",
+      "home": "http://localhost:8000/"
+    },
+    "create": {
+      "id": 126,
+      "requestStatus": 201,
+      "row": {
+        "id": 126,
+        "name": "HUZHIJIAN",
+        "message": "[테스트] 방명록 CRUD 20261212102812",
+        "created_at": "2026-12-12T10:28:12.168845+00:00"
+      },
+      "beforeCount": 6,
+      "onlyOwnEntryHasActions": true
+    },
+    "reload": {
+      "id": 126,
+      "visible": true,
+      "ownActionsVisible": true
+    },
+    "queryBeforeEdit": {
+      "count": 1,
+      "id": 126
+    },
+    "edit": {
+      "id": 126,
+      "requestStatus": 200,
+      "row": {
+        "id": 126,
+        "message": "[수정됨] 방명록 CRUD 20261212102812"
+      },
+      "editedText": "[수정됨] 방명록 CRUD 20261212102812"
+    },
+    "delete": {
+      "id": 126,
+      "requestStatus": 200,
+      "confirmText": "#126번 글을 삭제할까요? 삭제한 글은 되돌릴 수 없습니다.",
+      "deletedRow": {
+        "id": 126,
+        "book_id": "student01",
+        "name": "HUZHIJIAN",
+        "message": "[수정됨] 방명록 CRUD 20261212102812",
+        "created_at": "2026-12-12T10:28:12.168845+00:00"
+      },
+      "queryAfterDelete": []
+    },
+    "directApiAfterDelete": {
+      "status": 200,
+      "body": []
+    }
+  },
+  "errors": [],
+  "requests": [],
+  "status": "PASS"
+}
