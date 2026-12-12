@@ -150,7 +150,7 @@ GitHub Pages에는 `config.json`을 올리지 않습니다. 따라서 공개 사
 
 ![다크 모드와 클릭 3회](screenshots/pages-375-counter.png)
 
-2. **새 글과 번호** — localhost에서 새 글을 작성해 접수 안내에 `#126`가 표시되고, 최근 글 목록에도 #126이 나타난 상태입니다.
+2. **새 글과 번호** — localhost에서 새 글을 작성해 접수 안내에 `#126`이 표시되고, 최근 글 목록에도 #126이 나타난 상태입니다.
 
 ![새 글 #126과 접수 안내](screenshots/local-guestbook-created-126.png)
 
